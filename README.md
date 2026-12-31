@@ -21,6 +21,8 @@ These are independent, working portfolio demos with synthetic examples, not clie
 | [InvoiceDesk](https://github.com/seventeen2007/invoicedesk) | Local-first quote and invoice management for small businesses. | Flask, SQLite |
 | [DataRelay](https://github.com/seventeen2007/datarelay) · [Demo](https://datarelay-demo.vercel.app/) | Auditable sales CSV/XLSX normalization, rejected-row reporting, and Excel export. | Python |
 | [ClipCue](https://github.com/seventeen2007/clipcue) | Offline subtitle search, excerpt suggestions, and re-timed SRT export for authorized footage. | Python standard library |
+| [ReleaseCheck](https://github.com/seventeen2007/releasecheck) | Authorized HTTP smoke checks, broken same-origin links, accessibility signals, and HTML/JSON reports (20 tests). | Python standard library |
+| [Appointment Desk](https://github.com/seventeen2007/appointment-desk) | Local booking, conflict-safe rescheduling, audit history, and CSV export (17 tests). | Python, SQLite, HTML/CSS |
 
 ## Other repositories
 
