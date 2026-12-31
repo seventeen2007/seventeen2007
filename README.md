@@ -4,21 +4,29 @@ Software Engineering graduate (Rekayasa Perangkat Lunak, SMK Pawiyatan Surabaya,
 
 I build practical tools for small businesses: **Python automation**, **CSV/Excel data cleanup**, **Flask and Laravel web apps**, and **Telegram bots**. I also have hands-on experience in **IT support, data entry, inventory, and customer service**, and I'm open to remote operations and freelance work.
 
-## What I work with
+## Skills & tools
 
 - **Python**: data cleanup and reporting (CSV/Excel), automation scripts, Flask apps, Streamlit dashboards
 - **PHP / Laravel**: inventory and information-system web apps with MySQL
 - **Web**: HTML, CSS, JavaScript, Tailwind CSS
 - **Operations**: data entry, inventory records, IT support, customer service
 
-## Projects
+## Selected portfolio projects
+
+These are independent, working portfolio demos with synthetic examples, not client engagements. The featured repositories include setup instructions and reproducible test suites.
+
+| Project | What it does | Technology |
+|---|---|---|
+| [StockSentry](https://github.com/seventeen2007/stocksentry-laravel) | Stock movements, inventory audit trail, low-stock workflow, and CSV export. | Laravel, PHP |
+| [InvoiceDesk](https://github.com/seventeen2007/invoicedesk) | Local-first quote and invoice management for small businesses. | Flask, SQLite |
+| [DataRelay](https://github.com/seventeen2007/datarelay) · [Demo](https://datarelay-demo.vercel.app/) | Auditable sales CSV/XLSX normalization, rejected-row reporting, and Excel export. | Python |
+| [ClipCue](https://github.com/seventeen2007/clipcue) | Offline subtitle search, excerpt suggestions, and re-timed SRT export for authorized footage. | Python standard library |
+
+## Other repositories
 
 | Project | Description | Stack |
 |---|---|---|
 | [telegram-order-assistant](https://github.com/seventeen2007/telegram-order-assistant) | Telegram bot for small businesses: catalog, structured order intake, FAQ auto-replies, SQLite storage, and CSV/Excel sales export. | Python, SQLite, openpyxl |
-| [datarelay](https://github.com/seventeen2007/datarelay) | Offline sales data cleanup and reporting with auditable CSV/XLSX normalization, Excel exports, and responsive summaries. | Python |
-| [invoicedesk](https://github.com/seventeen2007/invoicedesk) | Local-first invoice and quote management workspace. | Flask, SQLite |
-| [stocksentry-laravel](https://github.com/seventeen2007/stocksentry-laravel) | Inventory, audit, CSV, and low-stock workflow automation, with a safe public demo. | Laravel, PHP |
 | [ai-financial-dashboard](https://github.com/seventeen2007/ai-financial-dashboard) | Monthly cash-flow dashboard backed by SQLite, with charts and a linear-regression forecast for the next month. | Python, Streamlit, Plotly |
 | [ecommerce-flashsale-automation](https://github.com/seventeen2007/ecommerce-flashsale-automation) | Local flash-sale sandbox: a Flask store with limited stock and a multithreaded client that sends concurrent checkout requests to it. | Python, Flask |
 | [ats-ai-screener](https://github.com/seventeen2007/ats-ai-screener) | Command-line resume screener that reads PDF resumes and ranks them against a job description with TF-IDF and cosine similarity. | Python, scikit-learn |
