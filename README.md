@@ -24,6 +24,18 @@ These are independent, working portfolio demos with synthetic examples, not clie
 | [ReleaseCheck](https://github.com/seventeen2007/releasecheck) | Authorized HTTP smoke checks, broken same-origin links, accessibility signals, and HTML/JSON reports (20 tests). | Python standard library |
 | [Appointment Desk](https://github.com/seventeen2007/appointment-desk) | Local booking, conflict-safe rescheduling, audit history, and CSV export (17 tests). | Python, SQLite, HTML/CSS |
 
+## New independent projects
+
+Five AI-assisted, independent portfolio projects built and tested with synthetic examples. These are working local tools, not client engagements or hosted production services.
+
+| Project | What it does | Verified evidence |
+| --- | --- | --- |
+| [ShiftGrid](https://github.com/seventeen2007/shiftgrid) | Offline staff scheduling with SQLite, availability and weekly-hour constraints, and CSV exports. | 48 local tests; 11/11 demo slots filled without constraint violations. |
+| [ArchiveGuard](https://github.com/seventeen2007/archiveguard) | Local SHA-256 directory manifests and file-integrity verification. | 18 local tests. |
+| [QueuePilot](https://github.com/seventeen2007/queuepilot) | Local SQLite-backed durable task queue with retries and at-least-once processing; not a hosted service. | 19 local tests. |
+| [SchemaPulse](https://github.com/seventeen2007/schemapulse) | API request-contract compatibility checker for a documented JSON Schema-like subset, with JSON and Markdown reports. | 44 local tests. |
+| [QuoteForge](https://github.com/seventeen2007/quoteforge) | Generates business quotation documents using synthetic data. | 36 local tests; both CI jobs passed. |
+
 ## Other repositories
 
 | Project | Description | Stack |
